@@ -81,6 +81,7 @@
 
 - [HTTP 아키텍쳐](https://github.com/heygw44/TIL/blob/master/Network/HTTP/HTTP%20%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90.md)
 - [HTTP 웹 기본지식](https://github.com/heygw44/TIL/blob/master/Network/HTTP/HTTP%EC%9B%B9%20%EA%B8%B0%EB%B3%B8%EC%A7%80%EC%8B%9D.md)
+- [컴퓨터네트워크하향식접근](https://github.com/heygw44/TIL/blob/main/Network/%EC%BB%B4%ED%93%A8%ED%84%B0%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%ED%95%98%ED%96%A5%EC%8B%9D%EC%A0%91%EA%B7%BC.md)
 
 ## OOP
 - [DDD](https://github.com/gwoprk98/TIL/blob/master/OOP/DDD.md)
