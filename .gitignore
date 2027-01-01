@@ -1,3 +1,6 @@
 # Local IDE / tooling folders
 .vscode/
 .cph/
+
+# macOS
+.DS_Store

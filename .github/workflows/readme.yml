@@ -1,0 +1,23 @@
+name: Update README index
+
+on:
+  push:
+    branches: [main]
+    paths: ["**.md", "scripts/build_readme.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_readme.py
+      - name: Commit if changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: README 목차 자동 갱신" README.md
+          git push
