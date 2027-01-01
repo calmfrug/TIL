@@ -1,3 +1,6 @@
+# 서블릿 API 리팩토링
+
+```java
 package com.sole.domain.auth.service;
 
 import com.sole.domain.auth.dto.LoginRequest;
@@ -94,3 +97,4 @@ public class AuthService {
         SecurityContextHolder.clearContext();
     }
 }
+```

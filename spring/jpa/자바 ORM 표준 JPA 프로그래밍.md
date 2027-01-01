@@ -1944,6 +1944,8 @@ public class App {
         tx.commit();
     }
 }
+```
+
 ```java
 public class App {
     public void printUserAndTeam(String memberId) {
@@ -4037,5 +4039,3 @@ public class JpaMain {
 ### 해결 방안
 - 영속성 컨텍스트 작업을 하기 전에 벌크 연산을 미리 실행한다.
 - 혹은, 벌크 연산 후 영속성 컨텍스트를 초기화 한다.
-
-

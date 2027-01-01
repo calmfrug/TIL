@@ -7,8 +7,8 @@
     - [인터넷통신](#인터넷통신)
     - [IP(인터넷 프로토콜)](#ip인터넷-프로토콜)
     - [TCP와 UDP](#tcp와-udp)
-    - [PORT](#dns)
-    - [DNS](#port)
+    - [PORT](#port)
+    - [DNS](#dns)
 - [URI와 웹 브라우저 요청 흐름](#uri와-웹-브라우저-요청-흐름)
     - [URI](#uri)
     - [웹 브라우저 요청 흐름](#웹-브라우저-요청-흐름)
@@ -446,7 +446,7 @@ Stateless
 - 지금은 HTTP 지속 연결 (Persistent Connections)로 문제 해결
 - HTTP/2, HTTP/3에서 더 많은 최적화
 
-![connection](https://github.com/gwoprk98/TIL/blob/master/assets/connection.png)
+![connection](/assets/connection.png)
 
 Stateless를 기억하자
 
@@ -458,7 +458,7 @@ Stateless를 기억하자
 
 ## HTTP 메시지
 
-![http메시지](https://github.com/gwoprk98/TIL/blob/master/assets/http%EB%A9%94%EC%8B%9C%EC%A7%80.png)
+![http메시지](/assets/http메시지.png)
 
 시작라인
 
